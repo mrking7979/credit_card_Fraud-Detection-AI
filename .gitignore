@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# Large datasets
+train_dataset.csv
+test_dataset.csv
+synthetic_fraud_ctgan.csv
+
+# Training artifacts (optional)
+ctgan_model.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Streamlit cache
+.streamlit/secrets.toml
